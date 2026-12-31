@@ -31,14 +31,14 @@ In audio and signal-processing hardware, clipping occurs when an input signal ex
 ## Verification & Testing
 
 ### 1. Breadboard & Microcontroller Wiring
-![Hardware Wiring](https://mail.google.com/mail/u/1/?ui=2&ik=4cfa372e27&attid=0.2&permmsgid=msg-f:1886120981466255257&th=1a2cd90a1fb50f99&view=att&disp=safe&realattid=B9FDCC79-A36F-4EB0-925B-B99DB94A3D56&zw)
+![Hardware Wiring](<img width="3024" height="3250" alt="IMG_6444" src="https://github.com/user-attachments/assets/50ff202a-b55a-4d7f-819d-5c9a1b8c8efc" />
+)
 
 ### 2. Clipping Threshold Trigger (`ADC >= 850`)
-![Clipping LED Active](https://mail.google.com/mail/u/1/?ui=2&ik=4cfa372e27&attid=0.1&permmsgid=msg-f:1886120981466255257&th=1a2cd90a1fb50f99&view=att&disp=safe&realattid=43B80E93-18F6-4CB9-9349-61DC49FA5A94&zw)
+![Clipping LED Active]()
 
 ### 3. Real-Time UART Telemetry (`115200` Baud)
-![Serial Monitor Output](<img width="1917" height="942" alt="Screenshot 2026-12-31 132646" src="https://github.com/user-attachments/assets/678b34df-3a93-42bf-a206-3a1a00c4071d" />
-)
+![Serial Monitor Output]()
 
 ## Engineering Notes & Troubleshooting
 * **Signal Simulation:** Used a 10kΩ potentiometer to produce a clean, repeatable DC sweep (`0–1023`) for deterministic threshold verification before moving to AC-coupled microphone inputs.
