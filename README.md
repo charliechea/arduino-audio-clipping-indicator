@@ -31,14 +31,15 @@ In audio and signal-processing hardware, clipping occurs when an input signal ex
 ## Verification & Testing
 
 ### 1. Breadboard & Microcontroller Wiring
-![Hardware Wiring](<img width="3024" height="3250" alt="IMG_6444" src="https://github.com/user-attachments/assets/50ff202a-b55a-4d7f-819d-5c9a1b8c8efc" />
-)
+<img width="3024" height="3250" alt="IMG_6444" src="https://github.com/user-attachments/assets/958bb6c2-1beb-4ab9-bb2e-47e4c24597e5" />
 
 ### 2. Clipping Threshold Trigger (`ADC >= 850`)
-![Clipping LED Active]()
+<img width="1162" height="868" alt="mail google" src="https://github.com/user-attachments/assets/7b5a9ec6-2eeb-45d1-ac8a-d8657da24849" />
+
 
 ### 3. Real-Time UART Telemetry (`115200` Baud)
-![Serial Monitor Output]()
+<img width="1917" height="942" alt="Screenshot 2026-12-31 132646" src="https://github.com/user-attachments/assets/45ec901f-69bf-4206-b7f8-0795e8e71012" />
+
 
 ## Engineering Notes & Troubleshooting
 * **Signal Simulation:** Used a 10kΩ potentiometer to produce a clean, repeatable DC sweep (`0–1023`) for deterministic threshold verification before moving to AC-coupled microphone inputs.
